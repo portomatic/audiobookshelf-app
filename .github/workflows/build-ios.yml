@@ -20,7 +20,7 @@ permissions:
 jobs:
   build:
     name: Build iOS simulator app
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     steps:
       - name: Check out sources
         uses: actions/checkout@v4
